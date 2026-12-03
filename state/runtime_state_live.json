@@ -768,6 +768,63 @@
       "t1": 911.4749999999999,
       "t2": 905.1999999999998,
       "t3": 892.6499999999997
+    },
+    "PAYTM|BUY|2026-12-03T10:55:00+05:30|2026-12-03T10:55:00+05:30": {
+      "symbol": "PAYTM",
+      "security_id": "6705",
+      "direction": "BUY",
+      "setup": "B1_ORB",
+      "setup_15m_timestamp": "2026-12-03T10:55:00+05:30",
+      "setup_15m_completion": "2026-12-03T11:00:00+05:30",
+      "setup_15m_open": 1744.3,
+      "setup_15m_high": 1751.5,
+      "setup_15m_low": 1744.3,
+      "setup_15m_close": 1751.5,
+      "setup_15m_rsi14": 60.792845948351,
+      "setup_15m_previous_rsi14": 49.8679842515833,
+      "setup_15m_rvol": 1.5041969299329054,
+      "daily_close": 1747.0,
+      "daily_volume": 6264508.0,
+      "trade_quality_score": 3.5,
+      "departure_score": 1.5,
+      "freshness_score": 0.0,
+      "base_candle_score": 2.0,
+      "base_candle_count": 3,
+      "zone_test_count": 7,
+      "zone_low": 1743.0,
+      "zone_high": 1746.4,
+      "curve_context": "HIGH",
+      "market_trend_aligned": true,
+      "orb_timestamp": "2026-12-03T09:15:00+05:30",
+      "orb_high": 1749.9,
+      "orb_low": 1735.9,
+      "orb_close": 1749.9,
+      "confirmation_5m_timestamp": "2026-12-03T10:55:00+05:30",
+      "confirmation_5m_close": 1751.5,
+      "confirmation_lag_minutes": -5.0,
+      "confirmation_lag_5m_candles": -1,
+      "status": "SKIPPED",
+      "signal_time": "2026-12-03T10:55:00+05:30",
+      "risk": {
+        "entry": 1751.5,
+        "sl": 1735.9,
+        "risk": 15.599999999999909,
+        "risk_percent": 0.8906651441621415,
+        "t1": 1774.8999999999999,
+        "t2": 1782.6999999999998,
+        "t3": 1798.2999999999997,
+        "rr_t1": 1.5,
+        "rr_t2": 2.0,
+        "rr_t3": 3.0,
+        "trailing_sl": 1663.925,
+        "trailing_stop_pct": 5.0,
+        "original_sl": 1735.9
+      },
+      "entry": 1751.5,
+      "sl": 1735.9,
+      "t1": 1774.8999999999999,
+      "t2": 1782.6999999999998,
+      "t3": 1798.2999999999997
     }
   },
   "pending_setups": {},
@@ -1941,13 +1998,20 @@
       "setup_15m_timestamp": "2026-12-03T10:40:00+05:30",
       "confirmation_5m_timestamp": "2026-12-03T10:40:00+05:30",
       "recorded_at": "2026-12-03T10:53:41.590129+05:30"
+    },
+    "PAYTM|BUY|2026-12-03T10:55:00+05:30": {
+      "symbol": "PAYTM",
+      "direction": "BUY",
+      "setup_15m_timestamp": "2026-12-03T10:55:00+05:30",
+      "confirmation_5m_timestamp": "2026-12-03T10:55:00+05:30",
+      "recorded_at": "2026-12-03T11:09:36.388514+05:30"
     }
   },
   "orb": {},
   "b1": {
     "AEGISLOG": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -1961,7 +2025,7 @@
     },
     "APLAPOLLO": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -1975,7 +2039,7 @@
     },
     "BAJAJFINSV": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -1989,7 +2053,7 @@
     },
     "BHARTIARTL": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2003,7 +2067,7 @@
     },
     "BSE": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2046,7 +2110,7 @@
     },
     "DIVISLAB": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2060,7 +2124,7 @@
     },
     "EICHERMOT": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2074,7 +2138,7 @@
     },
     "EMCURE": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2102,7 +2166,7 @@
     },
     "GODFRYPHLP": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2116,7 +2180,7 @@
     },
     "GODREJPROP": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2130,7 +2194,7 @@
     },
     "HDBFS": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2144,7 +2208,7 @@
     },
     "HONASA": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2158,7 +2222,7 @@
     },
     "IGIL": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2172,7 +2236,7 @@
     },
     "IIFL": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2216,7 +2280,7 @@
     },
     "KIRLOSENG": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2230,7 +2294,7 @@
     },
     "KPITTECH": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2244,7 +2308,7 @@
     },
     "LODHA": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2258,7 +2322,7 @@
     },
     "NAM-INDIA": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2272,7 +2336,7 @@
     },
     "NAUKRI": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2285,8 +2349,8 @@
       "setup": null
     },
     "PAYTM": {
-      "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "status": "CONSUMED",
+      "last_processed_5m": "2026-12-03T10:55:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2296,11 +2360,12 @@
         "close": 1749.9
       },
       "orb_source": "TODAY_ORB",
-      "setup": null
+      "setup": null,
+      "confirmation_5m_timestamp": "2026-12-03T10:55:00+05:30"
     },
     "PIIND": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2314,7 +2379,7 @@
     },
     "POONAWALLA": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2328,7 +2393,7 @@
     },
     "RRKABEL": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2357,7 +2422,7 @@
     },
     "TCS": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2371,7 +2436,7 @@
     },
     "TECHNOE": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2385,7 +2450,7 @@
     },
     "TITAN": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2399,7 +2464,7 @@
     },
     "TRENT": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2413,7 +2478,7 @@
     },
     "WOCKPHARMA": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2441,7 +2506,7 @@
     },
     "AONESTEELS": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2455,7 +2520,7 @@
     },
     "APOLLO": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2469,7 +2534,7 @@
     },
     "BHARATFORG": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2483,7 +2548,7 @@
     },
     "BLUESTARCO": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2497,7 +2562,7 @@
     },
     "BDL": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2511,7 +2576,7 @@
     },
     "ARVSMART": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -2525,7 +2590,7 @@
     },
     "BAJFINANCE": {
       "status": "WAITING_FOR_5M",
-      "last_processed_5m": "2026-12-03T10:50:00+05:30",
+      "last_processed_5m": "2026-12-03T11:00:00+05:30",
       "orb": {
         "timestamp": "2026-12-03T09:15:00+05:30",
         "date": "2026-12-03",
@@ -6448,7 +6513,7 @@
       }
     }
   },
-  "volume_gainers_last_refresh": "2026-12-03T10:50:00+05:30",
+  "volume_gainers_last_refresh": "2026-12-03T11:00:00+05:30",
   "_tg_update_id": 170211621,
   "last_status_time": "2026-11-20T14:56:47.616040+05:30"
 }
