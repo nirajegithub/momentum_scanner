@@ -455,6 +455,30 @@
       "prev_close": 1982.8,
       "prev_volume": 713007,
       "prev_trading_day": "2026-12-03"
+    },
+    {
+      "symbol": "APOLLO",
+      "security_id": "1134",
+      "exchange_segment": "NSE_EQ",
+      "instrument": "EQUITY",
+      "indices": [
+        "VOLUME_GAINERS"
+      ],
+      "membership_count": 1,
+      "universe_source": "DHAN_VOLUME_GAINERS",
+      "volume_gainer_added_at": "2026-12-04T09:46:37.359890+05:30"
+    },
+    {
+      "symbol": "BALRAMCHIN",
+      "security_id": "341",
+      "exchange_segment": "NSE_EQ",
+      "instrument": "EQUITY",
+      "indices": [
+        "VOLUME_GAINERS"
+      ],
+      "membership_count": 1,
+      "universe_source": "DHAN_VOLUME_GAINERS",
+      "volume_gainer_added_at": "2026-12-04T09:46:37.359890+05:30"
     }
   ],
   "signals": {},
