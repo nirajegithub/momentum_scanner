@@ -529,18 +529,6 @@
       "volume_gainer_added_at": "2026-12-04T10:32:29.025191+05:30"
     },
     {
-      "symbol": "BANKBEES",
-      "security_id": "11439",
-      "exchange_segment": "NSE_EQ",
-      "instrument": "EQUITY",
-      "indices": [
-        "VOLUME_GAINERS"
-      ],
-      "membership_count": 1,
-      "universe_source": "DHAN_VOLUME_GAINERS",
-      "volume_gainer_added_at": "2026-12-04T10:41:49.249510+05:30"
-    },
-    {
       "symbol": "AZAD",
       "security_id": "20905",
       "exchange_segment": "NSE_EQ",
@@ -550,7 +538,19 @@
       ],
       "membership_count": 1,
       "universe_source": "DHAN_VOLUME_GAINERS",
-      "volume_gainer_added_at": "2026-12-04T10:53:29.485436+05:30"
+      "volume_gainer_added_at": "2026-12-04T10:46:41.764824+05:30"
+    },
+    {
+      "symbol": "BANKBEES",
+      "security_id": "11439",
+      "exchange_segment": "NSE_EQ",
+      "instrument": "EQUITY",
+      "indices": [
+        "VOLUME_GAINERS"
+      ],
+      "membership_count": 1,
+      "universe_source": "DHAN_VOLUME_GAINERS",
+      "volume_gainer_added_at": "2026-12-04T10:46:41.764824+05:30"
     }
   ],
   "signals": {},
